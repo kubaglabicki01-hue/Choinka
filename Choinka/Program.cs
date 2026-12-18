@@ -23,7 +23,7 @@ switch (Console.ReadLine())
             }
             for (int j = 0; j < i * 2 + 1; j++)
             {
-                Console.Write("*");
+               Console.Write("*");
             }
             Console.WriteLine();
         }
@@ -54,9 +54,14 @@ switch (Console.ReadLine())
         Console.WriteLine("Wybrales 10-15 poziomowa choinke");
         Console.WriteLine("Podaj liczbe poziomow (10-15): ");
         int poziomy3 = Convert.ToInt32(Console.ReadLine());
-        if (poziomy3 < 10 || poziomy3 > 15)
+        if (poziomy3 < 10 )
         {
             Console.WriteLine("Niepoprawna liczba poziomow. Wybierz liczbe od 10 do 15.");
+            return;
+        }
+        else if (poziomy3 > 15)
+        {
+            Console.WriteLine("Choinka jest za duza baranie sonsiadowi dziure w podlodze zrobisz!");
             return;
         }
         for (int i = 0; i < poziomy3; i++)
@@ -74,6 +79,9 @@ switch (Console.ReadLine())
         break;
     case "4":
         Console.WriteLine("Wyjscie z programu...");
+        break;
+    default:
+        Console.WriteLine("Nie ma takiej opcji w menu!");
         break;
 }
 
